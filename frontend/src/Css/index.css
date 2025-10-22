@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+* Scroll suave global */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Offset para header fijo - ajusta según la altura de tu header */
+* {
+  scroll-margin-top: 80px;
+}
+
+/* Optimización para usuarios que prefieren menos movimiento */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Mejoras adicionales para ARKA Residences */
+body {
+  font-feature-settings: "liga" 1, "kern" 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scroll más suave en navegadores webkit */
+* {
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Estilos para scrollbar personalizada (opcional) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(251, 191, 36, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(251, 191, 36, 0.5);
+}
